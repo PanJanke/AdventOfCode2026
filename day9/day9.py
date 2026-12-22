@@ -93,6 +93,11 @@ while changed:
 grid = [row[1:-1] for row in grid[1:-1]]
 print_array(grid)
 
+# Zapis finalnej tablicy do pliku
+with open("day9 p2.txt", "w") as file:
+    for row in grid:
+        file.write("".join(row) + "\n")
+
 base_times = {
     '|': 2,
     '-': 3,
